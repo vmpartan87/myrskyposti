@@ -1,8 +1,8 @@
-# Myrskyposti
+# Stormpost
 
 A vertical-scrolling air mail adventure: take cargo jobs, pick your route across a big world, mind your fuel and build a better plane.
 
-Selaimessa toimiva mobiilipeli iPhonelle, iPadille ja Android-laitteille. Versio 0.6.0.
+Selaimessa toimiva mobiilipeli iPhonelle, iPadille ja Android-laitteille. Versio 0.8.0.
 
 ## Julkaisu ensimmäisen kerran
 

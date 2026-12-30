@@ -1,7 +1,7 @@
 {
   "id": "/myrskyposti/",
-  "name": "Myrskyposti",
-  "short_name": "Myrskyposti",
+  "name": "Stormpost",
+  "short_name": "Stormpost",
   "description": "A vertical-scrolling air mail adventure: take cargo jobs, pick your route across a big world, mind your fuel and build a better plane.",
   "lang": "en",
   "start_url": "./",
